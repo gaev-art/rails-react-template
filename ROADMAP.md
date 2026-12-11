@@ -387,7 +387,7 @@ This document outlines the planned enhancements to transform the React Starter K
 - **Documentation**: Update relevant docs in `/docs/`
 
 ### Version Management
-- Use **flexible version ranges** (Ruby 3.4+, Node 22+) in documentation
+- Use **flexible version ranges** (Ruby 3.4+, Node 24+) in documentation
 - Include **real-world API examples** with curl commands
 - Follow **Keep a Changelog** format for all updates
 

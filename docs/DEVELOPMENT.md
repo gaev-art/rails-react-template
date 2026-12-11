@@ -11,9 +11,9 @@ Before starting development, ensure you have the correct versions:
 
 ```bash
 # Check versions
-ruby --version    # Should be 3.4.5
-node --version    # Should be 22.18.0
-npm --version     # Should be compatible with Node 22.x
+ruby --version    # Should be 3.4.13
+node --version    # Should be 24.22.3
+npm --version     # Should be compatible with Node 24.x
 ```
 
 ### Initial Setup

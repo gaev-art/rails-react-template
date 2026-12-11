@@ -12,6 +12,7 @@ import { Checkbox } from '@/components/ui/checkbox'
 import { Input } from '@/components/ui/input'
 import { Textarea } from '@/components/ui/textarea'
 import { useTheme } from '@/hooks/useTheme'
+import { cn } from '@/lib/utils'
 import { AuthModal } from '../components/auth/AuthModal'
 import { UserProfile } from '../components/auth/UserProfile'
 import { useAuth } from '../contexts/AuthContext'
@@ -129,12 +130,11 @@ export default function MainPage() {
               {colorPalette.map((color) => (
                 <Card
                   key={color.name}
-                  className='transition-all duration-300 hover:scale-105 hover:shadow-lg'
+                  className={cn(
+                    'transition-all duration-300 hover:scale-105 hover:shadow-lg',
+                    color.className,
+                  )}
                   data-testid={`color-card-${color.name.toLowerCase()}`}
-                  style={{
-                    backgroundColor: `hsl(var(--${color.name.toLowerCase()}))`,
-                    color: `hsl(var(--${color.name.toLowerCase()}-foreground))`,
-                  }}
                 >
                   <CardContent className='p-4'>
                     <h3 className='font-semibold text-lg'>{color.name}</h3>

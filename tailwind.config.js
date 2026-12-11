@@ -65,12 +65,12 @@ export default {
         sm: 'calc(var(--radius) - 4px)',
       },
       borderColor: {
-        border: 'oklch(var(--border))',
-        input: 'oklch(var(--input))',
-        ring: 'oklch(var(--ring))',
+        border: 'var(--border)',
+        input: 'var(--input)',
+        ring: 'var(--ring)',
       },
       outlineColor: {
-        ring: 'oklch(var(--ring))',
+        ring: 'var(--ring)',
       },
     },
   },

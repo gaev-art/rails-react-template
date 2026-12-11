@@ -316,12 +316,12 @@ gcloud run deploy react-starter-kit \
 #### Prerequisites
 ```bash
 # Install Ruby
-rbenv install 3.4.5
-rbenv global 3.4.5
+rbenv install 3.4.13
+rbenv global 3.4.13
 
 # Install Node.js
-nvm install 22.18.0
-nvm use 22.18.0
+nvm install 24.22.3
+nvm use 24.22.3
 
 # Install dependencies
 gem install bundler

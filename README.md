@@ -40,8 +40,8 @@ This starter kit provides a production-ready foundation for building modern web 
 
 ## 📋 Prerequisites
 
-- **Ruby**: 3.4+ (tested with 3.4.5)
-- **Node.js**: 22+ (tested with 22.18.0)
+- **Ruby**: 3.4+ (tested with 3.4.13)
+- **Node.js**: 24+ (tested with 24.22.3)
 - **npm** or **pnpm**
 - **Docker** (for production deployment)
 

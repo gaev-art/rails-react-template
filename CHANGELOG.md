@@ -135,9 +135,9 @@ This is the initial release, so no migration is needed.
 - **TypeScript**: ^5.7.3
 - **Vite**: ^7.0.5
 - **Tailwind CSS**: ^4.0.6
-- **Ruby**: 3.4.5+
+- **Ruby**: 3.4.13+
 - **Rails**: 7.x
-- **Node.js**: 22.18.0+
+- **Node.js**: 24.22.3+
 
 ### Development Dependencies
 - **Biome**: 2.2.3 (Linting and formatting)
