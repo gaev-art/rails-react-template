@@ -51,7 +51,7 @@ gem "thruster", require: false
 # gem "image_processing", "~> 1.2"
 
 # Use Vite in Rails and bring joy to your JavaScript experience
-gem "vite_rails", "~> 3.0"
+gem "vite_rails", "~> 3.11"
 
 # An authentication system generator for Rails applications
 # we leave gem here to watch for security updates
