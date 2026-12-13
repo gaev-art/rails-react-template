@@ -12,7 +12,7 @@
     "@vitest/coverage-v8": "^3.2.4",
     "globals": "^16.0.0",
     "husky": "^9.1.7",
-    "jsdom": "^26.1.0",
+    "jsdom": "^31.1.0",
     "lint-staged": "^17.7.0",
     "postcss": "^8.5.6",
     "shadcn": "^4.24.1",
