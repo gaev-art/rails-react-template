@@ -42,7 +42,7 @@
     "@radix-ui/react-tooltip": "^1.2.0",
     "@tabler/icons-react": "^3.57.0",
     "@tailwindcss/forms": "^0.5.10",
-    "@tailwindcss/typography": "^0.5.16",
+    "@tailwindcss/typography": "^0.5.20",
     "@tailwindcss/vite": "^4.0.6",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.1.2",
