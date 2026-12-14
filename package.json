@@ -3,7 +3,7 @@
   "type": "module",
   "devDependencies": {
     "@biomejs/biome": "2.2.3",
-    "@commitlint/cli": "^19.8.1",
+    "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^19.8.1",
     "@tailwindcss/postcss": "^4.1.13",
     "@testing-library/jest-dom": "^6.8.0",
